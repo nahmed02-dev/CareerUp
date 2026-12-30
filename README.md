@@ -1,67 +1,50 @@
-<h1 align="center">CareerUp</h1>
+# CareerUp
 
-<p align="center">
-  A media-first professional networking platform connecting college students with employers.
-</p>
+**Media-first professional networking platform connecting university students with employers.**
 
-<br>
+CareerUp is a team-developed computer information systems capstone at Florida A&M University (Fall 2026). It provides an alternative to text-only résumés by allowing students to showcase projects, internships, research and other accomplishments through media, descriptions and skill tags.
 
-## Project Description
-CareerUp is a media-first professional social networking platform designed to connect college students with employers across multiple academic disciplines.
+## Project overview
 
-Instead of relying primarily on traditional text-based resumes, CareerUp allows students to showcase projects, internships, research, creative work, and other accomplishments through short videos, images, descriptions, and skill tags.
+- Student profiles and portfolios with media-based project showcases
+- Job and internship discovery, applications and recruiter workflows
+- Role-based authentication and authorization for five user roles: Student, Recruiter, Company Representative, Career Advisor and Administrator
+- Database-backed retrieval, search, filtering and workflow management
+- Messaging, company showcases and administrative reporting
 
-Recruiters and employers can discover students based on demonstrated work, review portfolios, communicate with candidates, post job and internship opportunities, and invite students to apply.
+## Technology
 
-## Team Members
-- Team Member 1 - Nafee Ahmed
-- Team Member 2 - Isaiah Alfred
-- Team Member 3 - Jordan Monts
-- Team Member 4 - Malcolm Richards
+| Layer | Technology |
+| --- | --- |
+| Frontend | React, JavaScript, HTML and CSS |
+| Backend | Java, Spring Boot |
+| Database | MySQL |
+| Development and design | IntelliJ IDEA, Git, Figma |
+| Testing | JUnit, Jest and documented workflow verification |
 
-## User Roles
-CareerUp includes five primary user roles:
+## Project documentation
 
-- Student
-- Recruiter
-- Company Representative
-- Career Advisor
-- Administrator
+The repository preserves the team's development history and sprint deliverables. The final implementation is located under Sprint 6, rather than the early prototype in the root `src/` directory.
 
-## Selected Technology
-- Programming Language: Java, HTML/CSS, Javascript
-- Framework: Spring Boot (Backend), React (Frontend) 
-- Database: mySql
-- Development Environment / IDE: Intellij
-- Testing Framework / Mechanism: JUnit (Backend), Jest (Frontend)
-- Version Control: Git
-- app mokup : figma
+| Resource | Location |
+| --- | --- |
+| Final application | [Sprint 6 deliverables](docs/Sprint-6/deliverables/) |
+| Frontend source | [React application](docs/Sprint-6/deliverables/frontend/) |
+| Backend source | [Spring Boot application](docs/Sprint-6/deliverables/backend/) |
+| Database assets | [MySQL schema and related files](docs/Sprint-6/deliverables/db/) |
+| Walkthrough | [Final project walkthrough (PDF)](docs/Sprint-6/docs/CareerUp-Final-Walkthrough.pdf) |
+| Requirements | [Official system requirements](docs/Sprint-6/docs/Official-System-Requirements.docx) |
+| Verification | [Recorded test coverage and limitations](docs/Sprint-6/docs/VERIFICATION.md) |
 
-## Repository Structure
-```text
-CareerUp/
-├── src/
-├── docs/
-└── README.md
-```
+## Running the project locally
 
-## Basic Setup Instructions
--  Prerequisites: Git, Java, Node.js, and MySQL
-- Clone the CareerUp repository to your computer.
-- Pull the latest version of the repository before making changes.
-- Open the backend project using IntelliJ IDEA.
-- Open the frontend project using IntelliJ IDEA.
-- Run the Spring Boot backend and React frontend from their development environments.
+See the [Sprint 6 setup guide](docs/Sprint-6/deliverables/README.md) for the package, launcher, database setup and rebuild instructions. The team documented Windows verification; Mac execution and some video-format tests remain unverified. This is an academic prototype, not a production deployment.
 
-## Selected Technology
-- Programming Language: Java, HTML/CSS, Javascript
-- Framework: Spring Boot (Backend), React (Frontend)
-- Database: mySql
-- Development Environment / IDE: Intellij
-- Testing Framework / Mechanism: JUnit (Backend), Jest (Frontend)
-<<<<<<< HEAD
+## Team
 
+- Nafee Ahmed
+- Isaiah Alfred
+- Jordan Monts
+- Malcolm Richards
 
-=======
-- Version Control: Git
->>>>>>> b75fdf062aabdf801e7af5dde6f105135aef3697
+Developed collaboratively for FAMU's CIS4910 capstone. The commit history and sprint documentation preserve individual contributions and attribution.
